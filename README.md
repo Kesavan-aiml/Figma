@@ -184,6 +184,9 @@ Figma
 
 ## OUTPUT:
 
+<img width="1917" height="840" alt="Screenshot 2026-12-11 141617" src="https://github.com/user-attachments/assets/9d179227-d0ff-446c-af68-4826848332f0" />
+<img width="1905" height="851" alt="Screenshot 2026-12-11 141719" src="https://github.com/user-attachments/assets/84c92f86-d00d-456d-a347-4ac31e6c83ff" />
+
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
